@@ -4,7 +4,7 @@ A responsive, vanilla JavaScript web application that parses standard Markdown t
 
 ## 🔗 Live Preview
 
-**[Click here to view the Live Preview of the Markdown Converter](#)** *(https://lowkeyelonmusk.github.io/md-to-html/)*
+**[Click here to view the Live Preview of the Markdown Converter](https://lowkeyelonmusk.github.io/md-to-html/)**
 
 ## 🚀 Features
 
